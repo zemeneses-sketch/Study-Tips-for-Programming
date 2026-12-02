@@ -3,3 +3,8 @@ This GitHub repository aims to help and teach students to have a foundation in p
 To apply this, this repository will be used to showcase different lessons in git commands.
 
 ## Git Best Practices
+
+## Helpful Learning Resources
+- GitHub Learn
+- Microsoft Learn
+- LinkedIn
