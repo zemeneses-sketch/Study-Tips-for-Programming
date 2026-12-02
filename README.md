@@ -5,3 +5,6 @@ To apply this, this repository will be used to showcase different lessons in git
 ## Git Best Practices
 
 ## Helpful Learning Resources
+- GitHub Learn
+- Microsoft Learn
+- LinkedIn
